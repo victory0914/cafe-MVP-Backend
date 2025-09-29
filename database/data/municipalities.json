@@ -1,0 +1,317 @@
+[
+  {
+    "id": 101,
+    "prefectureId": 1,
+    "name": "渋谷区",
+    "franchise_fee": 121000,
+    "monthly_royalty": 4400,
+    "available_slots": 4,
+    "event_count": 7
+  },
+  {
+    "id": 102,
+    "prefectureId": 1,
+    "name": "新宿区",
+    "franchise_fee": 121000,
+    "monthly_royalty": 4400,
+    "available_slots": 4,
+    "event_count": 8
+  },
+  {
+    "id": 103,
+    "prefectureId": 1,
+    "name": "港区",
+    "franchise_fee": 88000,
+    "monthly_royalty": 4400,
+    "available_slots": 2,
+    "event_count": 4
+  },
+  {
+    "id": 104,
+    "prefectureId": 1,
+    "name": "中央区",
+    "franchise_fee": 77000,
+    "monthly_royalty": 4400,
+    "available_slots": 2,
+    "event_count": 9
+  },
+  {
+    "id": 201,
+    "prefectureId": 2,
+    "name": "大阪市",
+    "franchise_fee": 110000,
+    "monthly_royalty": 4400,
+    "available_slots": 1,
+    "event_count": 2
+  },
+  {
+    "id": 202,
+    "prefectureId": 2,
+    "name": "堺市",
+    "franchise_fee": 99000,
+    "monthly_royalty": 4400,
+    "available_slots": 3,
+    "event_count": 8
+  },
+  {
+    "id": 203,
+    "prefectureId": 2,
+    "name": "豊中市",
+    "franchise_fee": 88000,
+    "monthly_royalty": 4400,
+    "available_slots": 4,
+    "event_count": 6
+  },
+  {
+    "id": 204,
+    "prefectureId": 2,
+    "name": "枚方市",
+    "franchise_fee": 121000,
+    "monthly_royalty": 4400,
+    "available_slots": 5,
+    "event_count": 8
+  },
+  {
+    "id": 301,
+    "prefectureId": 3,
+    "name": "名古屋市",
+    "franchise_fee": 99000,
+    "monthly_royalty": 4400,
+    "available_slots": 1,
+    "event_count": 2
+  },
+  {
+    "id": 302,
+    "prefectureId": 3,
+    "name": "豊田市",
+    "franchise_fee": 88000,
+    "monthly_royalty": 4400,
+    "available_slots": 1,
+    "event_count": 9
+  },
+  {
+    "id": 303,
+    "prefectureId": 3,
+    "name": "岡崎市",
+    "franchise_fee": 77000,
+    "monthly_royalty": 4400,
+    "available_slots": 1,
+    "event_count": 6
+  },
+  {
+    "id": 304,
+    "prefectureId": 3,
+    "name": "一宮市",
+    "franchise_fee": 110000,
+    "monthly_royalty": 4400,
+    "available_slots": 5,
+    "event_count": 6
+  },
+  {
+    "id": 401,
+    "prefectureId": 4,
+    "name": "横浜市",
+    "franchise_fee": 110000,
+    "monthly_royalty": 4400,
+    "available_slots": 1,
+    "event_count": 7
+  },
+  {
+    "id": 402,
+    "prefectureId": 4,
+    "name": "川崎市",
+    "franchise_fee": 77000,
+    "monthly_royalty": 4400,
+    "available_slots": 5,
+    "event_count": 0
+  },
+  {
+    "id": 403,
+    "prefectureId": 4,
+    "name": "相模原市",
+    "franchise_fee": 99000,
+    "monthly_royalty": 4400,
+    "available_slots": 3,
+    "event_count": 7
+  },
+  {
+    "id": 404,
+    "prefectureId": 4,
+    "name": "藤沢市",
+    "franchise_fee": 121000,
+    "monthly_royalty": 4400,
+    "available_slots": 1,
+    "event_count": 3
+  },
+  {
+    "id": 501,
+    "prefectureId": 5,
+    "name": "さいたま市",
+    "franchise_fee": 110000,
+    "monthly_royalty": 4400,
+    "available_slots": 4,
+    "event_count": 0
+  },
+  {
+    "id": 502,
+    "prefectureId": 5,
+    "name": "川越市",
+    "franchise_fee": 110000,
+    "monthly_royalty": 4400,
+    "available_slots": 5,
+    "event_count": 6
+  },
+  {
+    "id": 503,
+    "prefectureId": 5,
+    "name": "所沢市",
+    "franchise_fee": 88000,
+    "monthly_royalty": 4400,
+    "available_slots": 3,
+    "event_count": 7
+  },
+  {
+    "id": 504,
+    "prefectureId": 5,
+    "name": "越谷市",
+    "franchise_fee": 99000,
+    "monthly_royalty": 4400,
+    "available_slots": 3,
+    "event_count": 9
+  },
+  {
+    "id": 601,
+    "prefectureId": 6,
+    "name": "千葉市",
+    "franchise_fee": 77000,
+    "monthly_royalty": 4400,
+    "available_slots": 5,
+    "event_count": 9
+  },
+  {
+    "id": 602,
+    "prefectureId": 6,
+    "name": "千葉北市",
+    "franchise_fee": 110000,
+    "monthly_royalty": 4400,
+    "available_slots": 5,
+    "event_count": 2
+  },
+  {
+    "id": 603,
+    "prefectureId": 6,
+    "name": "千葉南市",
+    "franchise_fee": 88000,
+    "monthly_royalty": 4400,
+    "available_slots": 2,
+    "event_count": 1
+  },
+  {
+    "id": 701,
+    "prefectureId": 7,
+    "name": "兵庫市",
+    "franchise_fee": 77000,
+    "monthly_royalty": 4400,
+    "available_slots": 4,
+    "event_count": 1
+  },
+  {
+    "id": 702,
+    "prefectureId": 7,
+    "name": "兵庫北市",
+    "franchise_fee": 88000,
+    "monthly_royalty": 4400,
+    "available_slots": 3,
+    "event_count": 0
+  },
+  {
+    "id": 703,
+    "prefectureId": 7,
+    "name": "兵庫南市",
+    "franchise_fee": 121000,
+    "monthly_royalty": 4400,
+    "available_slots": 3,
+    "event_count": 0
+  },
+  {
+    "id": 801,
+    "prefectureId": 8,
+    "name": "北海市",
+    "franchise_fee": 99000,
+    "monthly_royalty": 4400,
+    "available_slots": 4,
+    "event_count": 2
+  },
+  {
+    "id": 802,
+    "prefectureId": 8,
+    "name": "北海北市",
+    "franchise_fee": 110000,
+    "monthly_royalty": 4400,
+    "available_slots": 3,
+    "event_count": 4
+  },
+  {
+    "id": 803,
+    "prefectureId": 8,
+    "name": "北海南市",
+    "franchise_fee": 99000,
+    "monthly_royalty": 4400,
+    "available_slots": 3,
+    "event_count": 7
+  },
+  {
+    "id": 901,
+    "prefectureId": 9,
+    "name": "福岡市",
+    "franchise_fee": 110000,
+    "monthly_royalty": 4400,
+    "available_slots": 4,
+    "event_count": 8
+  },
+  {
+    "id": 902,
+    "prefectureId": 9,
+    "name": "福岡北市",
+    "franchise_fee": 110000,
+    "monthly_royalty": 4400,
+    "available_slots": 5,
+    "event_count": 3
+  },
+  {
+    "id": 903,
+    "prefectureId": 9,
+    "name": "福岡南市",
+    "franchise_fee": 77000,
+    "monthly_royalty": 4400,
+    "available_slots": 5,
+    "event_count": 6
+  },
+  {
+    "id": 1001,
+    "prefectureId": 10,
+    "name": "静岡市",
+    "franchise_fee": 77000,
+    "monthly_royalty": 4400,
+    "available_slots": 2,
+    "event_count": 7
+  },
+  {
+    "id": 1002,
+    "prefectureId": 10,
+    "name": "静岡北市",
+    "franchise_fee": 77000,
+    "monthly_royalty": 4400,
+    "available_slots": 3,
+    "event_count": 1
+  },
+  {
+    "id": 1003,
+    "prefectureId": 10,
+    "name": "静岡南市",
+    "franchise_fee": 99000,
+    "monthly_royalty": 4400,
+    "available_slots": 1,
+    "event_count": 2
+  }
+]

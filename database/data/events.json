@@ -1,0 +1,50 @@
+[
+  {
+    "id": 1,
+    "title": "朝活カフェ会 in 渋谷",
+    "description": "朝の時間を有効活用して新しい出会いを楽しみましょう！",
+    "date": "2025-10-15",
+    "time": "08:00",
+    "location": "渋谷カフェスペース",
+    "address": "東京都渋谷区渋谷1-1-1",
+    "price": 1500,
+    "capacity": 12,
+    "availableSpots": 8,
+    "municipalityId": 101,
+    "organizerId": null,
+    "category": "morning",
+    "status": "published"
+  },
+  {
+    "id": 2,
+    "title": "ビジネス交流カフェ会",
+    "description": "起業家・フリーランス向けの交流会です",
+    "date": "2025-10-20",
+    "time": "14:00",
+    "location": "新宿ビジネスカフェ",
+    "address": "東京都新宿区新宿2-2-2",
+    "price": 2000,
+    "capacity": 15,
+    "availableSpots": 12,
+    "municipalityId": 102,
+    "organizerId": null,
+    "category": "business",
+    "status": "published"
+  },
+  {
+    "id": 3,
+    "title": "週末リラックスカフェ会",
+    "description": "ゆったりとした時間を過ごしながら新しい友達を作りませんか？",
+    "date": "2025-10-25",
+    "time": "15:30",
+    "location": "港区おしゃれカフェ",
+    "address": "東京都港区六本木3-3-3",
+    "price": 1800,
+    "capacity": 10,
+    "availableSpots": 6,
+    "municipalityId": 103,
+    "organizerId": null,
+    "category": "casual",
+    "status": "published"
+  }
+]
